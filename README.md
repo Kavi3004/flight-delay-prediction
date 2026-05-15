@@ -104,10 +104,10 @@ The project includes exploratory data analysis to understand:
 
 ---
 
-## 👩‍💻 Author
+## �‍💻 Author
 
-**Pamula Srilatha**
-B.Tech AIML Student
+**Andala Kavibabu**
+ML Developer
 
 ---
 
